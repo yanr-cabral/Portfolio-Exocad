@@ -6,6 +6,15 @@ Projetista CAD odontológico com experiência prática em **exocad** em laborat�
 
 > **Status:** portfólio em construção — os casos abaixo estão sendo desenhados e serão publicados um a um.
 
+## Experiência
+
+- **Laboratório de prótese dentária — Natal/RN** (jun/2024 a dez/2026)
+  - Desenho de coroas no **exocad**: coroas posteriores e inferiores
+  - Materiais: zircônia e dissilicato de lítio (e.max)
+  - Escaneamento de modelos, fresagem e manutenção de equipamentos do fluxo CAD/CAM
+  - Conferência de margem, contatos e oclusão antes da fresagem
+  - Volume de trabalho: cerca de 20 casos por dia
+
 ## Casos
 
 | # | Caso | Status |
@@ -29,6 +38,15 @@ Projetista CAD odontológico com experiência prática em **exocad** em laborat�
 Dental CAD designer with hands-on **exocad** experience in a dental laboratory. This portfolio shows training cases designed by me, with no patient data, covering margin design, anatomy, contacts and occlusion.
 
 > **Status:** portfolio under construction — the cases below are being designed and will be published one by one.
+
+## Experience
+
+- **Dental laboratory — Natal/RN, Brazil** (Jun 2024 – Dec 2026)
+  - Crown design in **exocad**: posterior and lower crowns
+  - Materials: zirconia and lithium disilicate (e.max)
+  - Model scanning, milling and equipment maintenance in the CAD/CAM workflow
+  - Margin, contact point and occlusion check before milling
+  - Work volume: around 20 cases per day
 
 ## Cases
 
